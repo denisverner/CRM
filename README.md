@@ -1,4 +1,4 @@
-# OK Žaluzie – CRM Automatizace SMS
+# OK Žaluzie – Automatizace SMS
 
 Automatický systém pro zpracování zákaznických poptávek přijatých přes SMS. Zprávy jsou přeposílány do Gmailu, kde je skript zpracuje pomocí Gemini AI, uloží do Google Sheets a vytvoří záznam v Google Kontaktech.
 
